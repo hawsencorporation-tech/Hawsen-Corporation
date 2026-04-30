@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hawsen Corporation | Corporate Portal</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #0b0b0b;
+            color: #ffffff;
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+
+        /* Navigasyon */
+        .navbar {
+            padding: 2.5rem 5%;
+            background: #000;
+            border-bottom: 1px solid #222;
+        }
+        .navbar-brand {
+            font-size: 2.5rem;
+            font-weight: 400;
+            letter-spacing: 4px;
+            color: #fff !important;
+            cursor: pointer;
+        }
+        .nav-link {
+            color: #fff !important;
+            margin-left: 35px;
+            font-size: 0.95rem;
+            text-transform: capitalize;
+            cursor: pointer;
+        }
+        .nav-link:hover { color: #ffc107 !important; }
+
+        /* Sayfa İçerik Alanları */
+        .page-content { padding: 80px 8%; min-height: 85vh; }
+        .hidden { display: none; }
+
+        /* Home Page */
+        .hero-title {
+            font-size: 4.2rem;
+            font-weight: bold;
+            text-align: center;
+            letter-spacing: 1px;
+            line-height: 1.1;
+            margin: 50px 0;
+            text-transform: uppercase;
+        }
+        .btn-get-touch {
+            background-color: transparent;
+            color: #ffc107;
+            border: 2px solid #ffc107;
+            padding: 10px 35px;
+            font-weight: bold;
+            display: block;
+            margin: 0 auto 50px auto;
+            border-radius: 0;
+            font-size: 0.9rem;
+            transition: 0.3s;
+        }
+        .btn-get-touch:hover {
+            background-color: #ffc107;
+            color: #000;
+        }
+        .hero-image {
+            width: 100%;
+            max-width: 1000px;
+            margin: 0 auto;
+            display: block;
+            border: 1px solid #222;
+        }
+        .quote-container {
+            font-size: 2.4rem;
+            text-align: center;
+            padding: 100px 10%;
+            line-height: 1.2;
+        }
+        .orange-banner {
+            background-color: #f15a24;
+            color: #fff;
+            font-size: 3.2rem;
+            font-weight: bold;
+            text-align: center;
+            padding: 100px 10%;
+            margin-top: 50px;
+        }
+
+        /* About Us */
+        .about-title { font-size: 5rem; font-weight: bold; margin-bottom: 50px; }
+        .about-para { font-size: 1.2rem; line-height: 1.7; color: #eee; margin-bottom: 40px; }
+        .ops-title { font-size: 1.8rem; font-weight: bold; margin-top: 60px; margin-bottom: 30px; }
+        .ops-item { margin-bottom: 25px; }
+        .ops-header { font-weight: bold; font-size: 1.3rem; display: block; margin-bottom: 5px; }
+        .ops-desc { font-size: 1.1rem; color: #ccc; margin-left: 20px; display: block; }
+
+        /* Contact Us */
+        .address-display {
+            font-size: 5.5rem;
+            font-weight: bold;
+            line-height: 0.9;
+            margin-top: 50px;
+            letter-spacing: -2px;
+        }
+
+        /* Employee Login */
+        .login-panel {
+            max-width: 450px;
+            margin: 100px auto;
+            padding: 50px;
+            background: #111;
+            border: 1px solid #222;
+            text-align: center;
+        }
+        .terminal-input {
+            width: 100%;
+            padding: 15px;
+            margin-bottom: 20px;
+            background: #000;
+            border: 1px solid #333;
+            color: #ffc107;
+            font-family: 'Courier New', monospace;
+        }
+        .alert-system {
+            color: #ff4d4d;
+            font-family: 'Courier New', monospace;
+            font-size: 0.8rem;
+            margin-top: 20px;
+            display: none;
+            border: 1px solid #ff4d4d;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+            <div class="navbar-brand" onclick="showPage('home')">HAWSEN CORPORATION</div>
+            <div class="ms-auto d-flex">
+                <div class="nav-link" onclick="showPage('home')">Home</div>
+                <div class="nav-link" onclick="showPage('about')">About Us</div>
+                <div class="nav-link" onclick="showPage('contact')">Contact Us</div>
+                <div class="nav-link" onclick="showPage('login')" style="color: #666 !important;">Employee Login</div>
+            </div>
+        </div>
+    </nav>
+
+    <div id="home" class="page-content">
+        <h1 class="hero-title">BRING STRAY ANIMALS TO ONE<br>OF OUR SHELTERS</h1>
+        <button class="btn btn-get-touch" onclick="showPage('contact')">GET IN TOUCH</button>
+        <img src="car_interior.jpg" class="hero-image">
+        <div class="quote-container">
+            "The level of a society’s civilization is measured by the security it provides to its silent friends."<br>
+            <span style="font-size: 1.4rem; color: #555; display: block; margin-top: 20px;">— Victor H.</span>
+        </div>
+        <div class="orange-banner">
+            Protect stray animals and ensure their well-being with our premium care services.
+        </div>
+    </div>
+
+    <div id="about" class="page-content hidden">
+        <h1 class="about-title">About Us</h1>
+        <div class="about-para">
+            Founded in 1994 by Victor Hawsen, Hawsen Corporation is the premier leader in private animal shelter management and rehabilitation services across the United States. Our mission is built upon Mr. Hawsen's core principle of "uninterrupted protection," ensuring that every living being under our care receives the highest standard of professional attention.
+        </div>
+        <div class="about-para">
+            What defines Hawsen Corporation is our rigorous and absolute oversight mechanism. To maintain the integrity of our facilities, the corporation employs specialized field operation teams and official staff physicians who conduct systematic, on-site evaluations of our entire national network.
+        </div>
+        <h2 class="ops-title">Our Operational Standards:</h2>
+        <div class="ops-item">
+            <span class="ops-header">• Routine Field Inspections:</span>
+            <span class="ops-desc">Our corporate inspectors conduct unannounced visits to ensure that every shelter adheres strictly to Hawsen’s operational efficiency and safety protocols.</span>
+        </div>
+        <div class="ops-item">
+            <span class="ops-header">• Mobile Medical Network:</span>
+            <span class="ops-desc">A dedicated team of staff doctors travels across all facilities to perform comprehensive biological check-ups, monitor health trends and our own pharmaceutical manufacturers.</span>
+        </div>
+        <div class="ops-item">
+            <span class="ops-header">• Centralized Command:</span>
+            <span class="ops-desc">Every local shelter operates under a unified chain of command, following the strict logistical and disciplinary guidelines established by Victor Hawsen at our corporate headquarters.</span>
+        </div>
+    </div>
+
+    <div id="contact" class="page-content hidden">
+        <div class="address-display">
+            420 Eastridge Hollow Street<br>
+            New York, NY 10021
+        </div>
+    </div>
+
+    <div id="login" class="page-content hidden">
+        <div class="login-panel">
+            <h4 style="letter-spacing: 3px; margin-bottom: 30px;">INTERNAL LOGIN</h4>
+            <input type="text" class="terminal-input" placeholder="USER_ID">
+            <input type="password" class="terminal-input" placeholder="PASSKEY">
+            <button class="btn btn-outline-warning w-100" onclick="handleLogin()" style="border-radius: 0;">AUTHENTICATE</button>
+            <div id="error-msg" class="alert-system">
+                [CRITICAL ERROR]: UNAUTHORIZED ACCESS.<br>
+                SECURITY PROTOCOL 9 ACTIVATED.
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showPage(pageId) {
+            const pages = ['home', 'about', 'contact', 'login'];
+            pages.forEach(p => document.getElementById(p).classList.add('hidden'));
+            document.getElementById(pageId).classList.remove('hidden');
+            window.scrollTo(0,0);
+        }
+
+        function handleLogin() {
+            const error = document.getElementById('error-msg');
+            error.style.display = 'block';
+            setTimeout(() => {
+                alert("ACCESS DENIED.");
+                showPage('home');
+                error.style.display = 'none';
+            }, 3000);
+        }
+    </script>
+
+</body>
+</html>
